@@ -1,0 +1,17 @@
+# Environnements Python
+env/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Django
+db.sqlite3
+*.sqlite3
+media/
+staticfiles/
+
+# Editeurs / systeme
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
